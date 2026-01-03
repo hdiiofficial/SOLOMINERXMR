@@ -18,11 +18,6 @@ RPC_PORT=18081
 # ===============================
 # CHECK STORAGE
 # ===============================
-FREE_GB=$(df -BG "$HOME" | awk 'NR==2 {print $4}' | tr -d 'G')
-if [ "$FREE_GB" -lt 180 ]; then
-    echo "[!] STORAGE KURANG (${FREE_GB}GB). SOLO MINING TIDAK MUNGKIN"
-    exit 1
-fi
 
 # ===============================
 # INSTALL DEPENDENCIES
